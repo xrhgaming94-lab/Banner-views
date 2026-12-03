@@ -98,7 +98,7 @@ def load_font(size: int, bold: bool = False):
 
 # ================= INFO FETCH =================
 async def fetch_info(uid: str, retries: int = 3, delay: float = 0.6):
-    url = f"{INFO_API_URL}?uid={uid}"
+    url = f"{INFO_API_URL}?uid={uid}&key=STARGMR"
     last_err = None
 
     for attempt in range(1, retries + 1):
